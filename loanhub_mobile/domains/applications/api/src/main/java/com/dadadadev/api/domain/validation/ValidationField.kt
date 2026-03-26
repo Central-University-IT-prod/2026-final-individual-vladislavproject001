@@ -1,0 +1,45 @@
+package com.dadadadev.api.domain.validation
+
+/** Поле, в котором произошла ошибка валидации. */
+enum class ValidationField {
+    FIRST_NAME,
+    LAST_NAME,
+    MIDDLE_NAME,
+    BIRTH_DATE,
+
+    EMAIL,
+    PHONE,
+    INN,
+    SNILS,
+    PASSPORT_SERIES,
+    PASSPORT_NUMBER,
+    PASSPORT_ISSUED_BY,
+    PASSPORT_ISSUE_DATE,
+    PASSPORT_DIVISION_CODE,
+
+    REGISTRATION_ADDRESS,
+    RESIDENCE_ADDRESS,
+    POSTAL_CODE,
+
+    EMPLOYER_NAME,
+    EMPLOYER_INN,
+
+    MONTHLY_INCOME,
+
+    CONSUMER_AMOUNT,
+    CONSUMER_TERM,
+
+    MORTGAGE_AMOUNT,
+    MORTGAGE_TERM,
+    PROPERTY_ADDRESS,
+
+    AUTO_AMOUNT,
+    AUTO_TERM,
+    VEHICLE_MAKE,
+    DESIRED_LIMIT,
+
+    LEASING_SUBJECT,
+    LEASING_ITEM_PRICE,
+    LEASING_ADVANCE_PAYMENT_PERCENT,
+    LEASING_TERM,
+}

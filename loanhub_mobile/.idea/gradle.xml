@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleMigrationSettings" migrationVersion="1" />
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <compositeConfiguration>
+          <compositeBuild compositeDefinitionSource="SCRIPT">
+            <builds>
+              <build path="$PROJECT_DIR$/build-logic" name="build-logic">
+                <projects>
+                  <project path="$PROJECT_DIR$/build-logic" />
+                  <project path="$PROJECT_DIR$/build-logic/convention" />
+                </projects>
+              </build>
+            </builds>
+          </compositeBuild>
+        </compositeConfiguration>
+        <option name="testRunner" value="CHOOSE_PER_TEST" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="gradleJvm" value="#GRADLE_LOCAL_JAVA_HOME" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/app" />
+            <option value="$PROJECT_DIR$/build-logic" />
+            <option value="$PROJECT_DIR$/build-logic/convention" />
+            <option value="$PROJECT_DIR$/core" />
+            <option value="$PROJECT_DIR$/core/common" />
+            <option value="$PROJECT_DIR$/core/designsystem" />
+            <option value="$PROJECT_DIR$/core/domain" />
+            <option value="$PROJECT_DIR$/core/navigation" />
+            <option value="$PROJECT_DIR$/core/network" />
+            <option value="$PROJECT_DIR$/core/ui-utils" />
+            <option value="$PROJECT_DIR$/domains" />
+            <option value="$PROJECT_DIR$/domains/applications" />
+            <option value="$PROJECT_DIR$/domains/applications/api" />
+            <option value="$PROJECT_DIR$/domains/applications/impl" />
+            <option value="$PROJECT_DIR$/domains/auth" />
+            <option value="$PROJECT_DIR$/domains/auth/api" />
+            <option value="$PROJECT_DIR$/domains/auth/impl" />
+            <option value="$PROJECT_DIR$/domains/exchange" />
+            <option value="$PROJECT_DIR$/domains/exchange/api" />
+            <option value="$PROJECT_DIR$/domains/exchange/impl" />
+            <option value="$PROJECT_DIR$/domains/identity" />
+            <option value="$PROJECT_DIR$/domains/identity/api" />
+            <option value="$PROJECT_DIR$/domains/identity/impl" />
+            <option value="$PROJECT_DIR$/domains/notifications" />
+            <option value="$PROJECT_DIR$/domains/notifications/api" />
+            <option value="$PROJECT_DIR$/domains/notifications/impl" />
+            <option value="$PROJECT_DIR$/domains/partners" />
+            <option value="$PROJECT_DIR$/domains/partners/api" />
+            <option value="$PROJECT_DIR$/domains/partners/impl" />
+            <option value="$PROJECT_DIR$/domains/suggestions" />
+            <option value="$PROJECT_DIR$/domains/suggestions/api" />
+            <option value="$PROJECT_DIR$/domains/suggestions/impl" />
+            <option value="$PROJECT_DIR$/feature" />
+            <option value="$PROJECT_DIR$/feature/application-form" />
+            <option value="$PROJECT_DIR$/feature/application-form/api" />
+            <option value="$PROJECT_DIR$/feature/application-form/impl" />
+            <option value="$PROJECT_DIR$/feature/application-view" />
+            <option value="$PROJECT_DIR$/feature/application-view/api" />
+            <option value="$PROJECT_DIR$/feature/application-view/impl" />
+            <option value="$PROJECT_DIR$/feature/applications-list" />
+            <option value="$PROJECT_DIR$/feature/applications-list/api" />
+            <option value="$PROJECT_DIR$/feature/applications-list/impl" />
+            <option value="$PROJECT_DIR$/feature/home" />
+            <option value="$PROJECT_DIR$/feature/home/my-applications" />
+            <option value="$PROJECT_DIR$/feature/home/my-applications/api" />
+            <option value="$PROJECT_DIR$/feature/home/my-applications/impl" />
+            <option value="$PROJECT_DIR$/feature/home/navigation" />
+            <option value="$PROJECT_DIR$/feature/home/navigation/api" />
+            <option value="$PROJECT_DIR$/feature/home/navigation/impl" />
+            <option value="$PROJECT_DIR$/feature/home/offers-list" />
+            <option value="$PROJECT_DIR$/feature/home/offers-list/api" />
+            <option value="$PROJECT_DIR$/feature/home/offers-list/impl" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>
